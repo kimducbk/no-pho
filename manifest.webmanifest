@@ -1,1 +1,1 @@
-{ "name": "Nợ Phở", "short_name": "Nợ Phở", "lang": "vi", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#17191a", "theme_color": "#17191a", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
+{ "name": "Cuộc Chiến Phở", "short_name": "Cuộc Chiến Phở", "lang": "vi", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#17191a", "theme_color": "#17191a", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
